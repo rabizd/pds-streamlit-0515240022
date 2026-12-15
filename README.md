@@ -4,7 +4,7 @@
 **Student number:** 0515240022
 **Course:** Programming for Data Science - Term Project
 
-**Live app:** [STREAMLIT LINKİNİ BURAYA YAPIŞTIR]
+**Live app:** (https://pds-app-0515240022.streamlit.app/)
 
 ## Project description
 This Streamlit app predicts whether a movie will be a **Hit** (gross ≥ 2 × budget) or a **Flop** at the box office, using only information known before the release: budget, runtime, year, genre, age rating and country. The app walks through the full data science workflow in six tabs: data overview, visualization, pre-processing, feature importance, a Random Forest classification model and a prediction interface.
